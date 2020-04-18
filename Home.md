@@ -114,17 +114,17 @@ floating-point values – so apparent ties may not really be ties).
 -------------------------------------------------------------------------------------------------------
 Leader Board
 A few notes about the leader board:
-• When the server is started, the leader board initially starts empty.
-• If the leader board contains fewer than three entries, only display the current number of
+- When the server is started, the leader board initially starts empty.
+- If the leader board contains fewer than three entries, only display the current number of
 entries.
-• Ordering in the event of a tie is unspecified - i.e., either ordering option is okay. (Since
+- Ordering in the event of a tie is unspecified - i.e., either ordering option is okay. (Since
 scores are floating point numbers, we expect exact ties to be extremely rare.)
-o (This means you should probably consider handling ties in whichever way is
+- (This means you should probably consider handling ties in whichever way is
 easiest / least complicated to code - don't make it more complicated than
 necessary!)
-• The output of the client should display each person on the leader board on its own line
+- The output of the client should display each person on the leader board on its own line
 with each line displaying the user name and the score (as shown in the example below.)
-• Did you notice that the data structure storing the leader board is shared among the
+- Did you notice that the data structure storing the leader board is shared among the
 different client threads? Your program should protect against any issues that may arise
 from sharing the leader board.
 -------------------------------------------------------------------------------------------------------
